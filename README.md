@@ -332,3 +332,11 @@ Si encuentras algún problema o tienes preguntas:
 ---
 
 **Desarrollado con ❤️ para la gestión eficiente de parking**
+
+## 📞 Contacto
+
+Para consultas técnicas o soporte, contacta al equipo de desarrollo.
+
+## 🔄 Actualizaciones
+
+Consulta el [CHANGELOG.md](CHANGELOG.md) para ver el historial completo de cambios.
