@@ -1,6 +1,6 @@
 {
   "name": "parking-management-api",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "API para gestión de parking con autenticación JWT y roles",
   "main": "src/server.js",
   "scripts": {
